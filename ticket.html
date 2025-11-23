@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future Dev Conf 2025</title>
+  <link rel="stylesheet" href="ticket.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🚀 Future Dev Conf 2025 Starts Now!</h1>
+    <p class="subtitle">Book your place for the most advanced coding conference of the decade.</p>
+
+    <!-- Upload Avatar -->
+    <div class="upload-box" id="dropZone">
+      <span>Drag & Drop or Click to Upload</span>
+      <input type="file" id="fileUpload" accept="image/png, image/jpeg" hidden>
+    </div>
+
+    <small>Upload JPG or PNG (Max 5MB)</small>
+
+    <!-- Inputs -->
+    <form id="ticketForm">
+      <input type="text" id="fullName" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="text" id="github" placeholder="GitHub Username" required>
+      <button type="submit" id="generateBtn">Create My Ticket</button>
+    </form>
+
+    <p id="successMessage"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
